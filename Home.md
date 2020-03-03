@@ -2,6 +2,7 @@
 
 [Community Resources](#community-resources)
   - [Chain Sync Snapshots](#chain-sync-snapshots)
+  - [Block Explorers](#block-explorers)
   - [Docker Examples](#docker-examples)
   - [Kubernetes Examples](#kubernetes-examples)
   - [lotus JSON RPC tools](#lotus-json-rpc-tools)
@@ -15,6 +16,12 @@
 #### Chain Sync Snapshots
 
 - [lotus chain snapshots from Textile](https://lotus-archives.textile.io/) - for faster node syncing
+
+#### Block Explorers
+
+- [Testnet Stats Dashboard](https://stats.testnet.filecoin.io/)
+- [Filscan.io](https://filscan.io)
+- [Filscout.io](https://filscout.io)
 
 #### Docker Examples
 
