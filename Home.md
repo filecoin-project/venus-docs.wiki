@@ -19,8 +19,8 @@
 
 #### Block Explorers
 
-- [Testnet Stats Dashboard](https://stats.testnet.filecoin.io/)
-- [Filscan.io](https://filscan.io)
+- [Testnet Stats Dashboard](https://stats.testnet.filecoin.io/) - uses Grafana + InfluxDB
+- [Filscan.io](https://filscan.io) - Github for this [backend](https://github.com/filecoin-shipyard/filscan-backend) and [frontend](https://github.com/filecoin-shipyard/filscan-frontend)
 - [Filscout.io](https://filscout.io)
 
 #### Docker Examples
