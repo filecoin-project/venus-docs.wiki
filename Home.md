@@ -18,7 +18,7 @@
 
 #### Docker Examples
 
-- https://github.com/filecoin-project/lotus/tree/master/tools/dockers/docker-examples
+- [Community-contributed dockers](https://github.com/filecoin-project/lotus/tree/master/tools/dockers/docker-examples) in the lotus repo
 
 #### Kubernetes Examples
 
