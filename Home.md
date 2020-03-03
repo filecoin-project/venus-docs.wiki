@@ -1,19 +1,26 @@
->  Wiki for useful info related to Filecoin
+>  Wiki for useful tools related to Filecoin
+
+[Community Resources](#community-resources)
+  - [Chain Sync Snapshots](#chain-sync-snapshots)
+  - [Docker Examples](#docker-examples)
+  - [Kubernetes Examples](#kubernetes-examples)
+  - [lotus JSON RPC tools](#lotus-json-rpc-tools)
+  - [Wallet tools](#wallet-tools)
 
 
 ![lotus logo](https://github.com/filecoin-project/lotus/blob/master/documentation/images/lotus_logo_h.png) 
 
 ## Community Resources
 
-Chain Sync Snapshots
+#### Chain Sync Snapshots
 
-- [lotus chain snapshots from Textile](https://lotus-archives.textile.io/) - for faster syncing
+- [lotus chain snapshots from Textile](https://lotus-archives.textile.io/) - for faster node syncing
 
-Docker Examples
+#### Docker Examples
 
 - https://github.com/filecoin-project/lotus/tree/master/tools/dockers/docker-examples
 
-Kubernetes Examples
+#### Kubernetes Examples
 
 - https://github.com/PatHoo/filecoin-k8s
 
@@ -22,12 +29,12 @@ Kubernetes Examples
   - https://github.com/openworklabs/filecoin-chart
   - https://github.com/openworklabs/filecoin-docker
 
-lotus JSON RPC tools
+#### lotus JSON RPC tools
 
 - [Postman JSON responses sample](https://documenter.getpostman.com/view/4872192/SWLh5mUd?version=latest)
 - [JSON RPC Engine](https://www.npmjs.com/package/@openworklabs/lotus-jsonrpc-engine) (used to created the Postman example)
 
-Wallet tools
+#### Wallet tools
 
 - [Ledger integration library](https://github.com/Zondax/ledger-filecoin/)
 - Standalone transaction signing and serialization library and service (in progress)
