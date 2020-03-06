@@ -48,4 +48,4 @@
 #### Wallet tools
 
 - [Ledger integration library](https://github.com/Zondax/ledger-filecoin/)
-- [Standalone Filecoin transaction signing and serialization library and service](https://github.com/filecoin-project/filecoin-rs) (in progress)
+- [Standalone Filecoin transaction signing and serialization library and service](https://github.com/zondax/filecoin-rs) (in progress)
