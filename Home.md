@@ -52,10 +52,10 @@ Tools for sending and receiving FIL tokens.
 
 #### Wallets
 
-- [Ledger integration library](https://github.com/Zondax/ledger-filecoin/) for the Ledger hardware wallet
-- [Glif web wallet](https://github.com/openworklabs/filecoin-web-wallet) (in progress)
+- [Ledger integration library](https://github.com/Zondax/ledger-filecoin/) - for developers of wallets or applications wishing to integrate with the Ledger hardware device
+- [Glif web wallet](https://github.com/openworklabs/filecoin-web-wallet) (in progress) - web wallet built with Next.js that supports sending & receiving FIL from a Ledger device
 - Mobile wallets (to come)
 
 #### Signing Tools
 
-- [Filecoin transaction signing and serialization library and service](https://github.com/zondax/filecoin-rs) (in progress)
+- [Filecoin transaction signing and serialization library and service](https://github.com/zondax/filecoin-rs) (in progress) - a Rust / WASM / JSONRPC service for sending signed messages to the Filecoin network
