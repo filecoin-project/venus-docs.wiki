@@ -4,7 +4,8 @@ This page lists resources, tooling, and other community projects to aid in insta
   - [1. Installation](#1-installation)
   - [2. Network Status](#2-network-status)
   - [3. APIs & Developer Tools](#3-apis-developer-tools)
-  - [4. Wallets](#wallets)
+  - [4. Mining](#4-mining)
+  - [5. Wallets](#5-wallets)
 
 ## 1. Installation
 
@@ -35,7 +36,7 @@ Tools and resources to check status & details for the network & chain.
 #### Block Explorers
 
 - [Testnet Stats Dashboard](https://stats.testnet.filecoin.io/) - uses Grafana + InfluxDB
-- [Filscan.io](https://filscan.io) - Github for this [backend](https://github.com/filecoin-shipyard/filscan-backend) and [frontend](https://github.com/filecoin-shipyard/filscan-frontend)
+- [Filscan.io](https://filscan.io)
 - [Filscout.io](https://filscout.io)
 - [Filplorer](https://filplorer.com/)
 
@@ -46,7 +47,7 @@ Tools and resources to check status & details for the network & chain.
 ## 3. APIs & Developer Tools
 
 #### API Clients
-- [js-filecoin-api-client](https://github.com/filecoin-shipyard/js-filecoin-api-client) API client for go-filecoin (compatible with 0.5.7; updates to come)
+- [js-filecoin-api-client](https://github.com/filecoin-shipyard/js-filecoin-api-client) - API client for go-filecoin (compatible with 0.5.7; updates to come)
 - [JSON RPC Engine](https://www.npmjs.com/package/@openworklabs/lotus-jsonrpc-engine) | [Responses sample](https://documenter.getpostman.com/view/4872192/SWLh5mUd?version=latest) - a convenience library for interacting with the lotus implementation's JSONRPC API.
 
 #### Additional Tools
@@ -55,7 +56,10 @@ Tools and resources to check status & details for the network & chain.
 #### REST Clients
 - [Starling REST API](https://github.com/smalldata-industries/starling-api) - RESTful API that simplifies storing data
 
-## 4. Wallets
+## 4. Mining
+- [Hactar](https://www.hactar.app/) - analytics for your Filecoin miner node
+
+## 5. Wallets
 
 Tools for sending and receiving FIL tokens.
 
