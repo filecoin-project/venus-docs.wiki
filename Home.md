@@ -45,15 +45,15 @@ Tools and resources to check status & details for the network & chain.
 
 ## 3. APIs & Developer Tools
 
-#### Core API Clients
+#### API Clients
 - [js-filecoin-api-client](https://github.com/filecoin-shipyard/js-filecoin-api-client) API client for go-filecoin (compatible with 0.5.7; updates to come)
-- [Postman JSON responses sample](https://documenter.getpostman.com/view/4872192/SWLh5mUd?version=latest)
-- [JSON RPC Engine](https://www.npmjs.com/package/@openworklabs/lotus-jsonrpc-engine) (used to created the Postman example)
+- [JSON RPC Engine](https://www.npmjs.com/package/@openworklabs/lotus-jsonrpc-engine) | [Responses sample](https://documenter.getpostman.com/view/4872192/SWLh5mUd?version=latest) - a convenience library for interacting with the lotus implementation's JSONRPC API.
 
 #### Additional Tools
+- [powergate](https://github.com/textileio/powergate) - helper tools for checking miner reputation, making and watching deals, and more
 
 #### REST Clients
-- [Starling REST API](https://github.com/smalldata-industries/starling-api) - RESTful API that simplifies storing, checking, and 
+- [Starling REST API](https://github.com/smalldata-industries/starling-api) - RESTful API that simplifies storing data
 
 ## 4. Wallets
 
