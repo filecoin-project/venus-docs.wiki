@@ -26,16 +26,18 @@ Resources for setting up Filecoin and connecting to a network.
   - https://github.com/openworklabs/filecoin-docker
 
 #### Simple Clients
-- [Starling CLI](https://starlingstorage.io/overview.html) - a user-friendly command-line client in Node.js. Designed for digital preservation settings, with REST API.
+- [Starling CLI](https://starlingstorage.io/overview.html) - a user-friendly command-line client in Node.js. Designed for digital preservation storage, with REST API.
 - Web client (to come)
 
 ## 2. Network Status
 
 Tools and resources to check status & details for the network & chain.
 
+#### Network Stats
+- [Testnet Stats Dashboard](https://stats.testnet.filecoin.io/) - uses Grafana + InfluxDB
+
 #### Block Explorers
 
-- [Testnet Stats Dashboard](https://stats.testnet.filecoin.io/) - uses Grafana + InfluxDB
 - [Filscan.io](https://filscan.io)
 - [Filscout.io](https://filscout.io)
 - [Filplorer](https://filplorer.com/)
