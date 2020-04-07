@@ -1,22 +1,32 @@
->  Wiki for useful tools related to Filecoin
+# Filecoin Community Resources
+This page lists resources, tooling, and other community projects to aid you in installing, using & building on Filecoin.
 
-[Community Resources](#community-resources)
-  - [Chain Sync Snapshots](#chain-sync-snapshots)
-  - [Block Explorers](#block-explorers)
-  - [Docker Examples](#docker-examples)
-  - [Kubernetes Examples](#kubernetes-examples)
-  - [lotus JSON RPC tools](#lotus-json-rpc-tools)
-  - [Wallet tools](#wallet-tools)
+  - [1. Installation](#1-installation)
+  - [2. Network Status](#2-network-status)
+  - [3. APIs & Developer Tools](#3-apis-developer-tools)
+  - [4. Wallets](#wallets)
 
+## 1. Installation
 
-![lotus logo](https://github.com/filecoin-project/lotus/blob/master/documentation/images/lotus_logo_h.png) 
-
-## Community Resources
-This page includes resources, tooling, and other projects built by the community.
+Resources for setting up a Filecoin node and connecting to a network
 
 #### Chain Sync Snapshots
 
 - [lotus chain snapshots from Textile](https://lotus-archives.textile.io/) - for faster node syncing
+
+#### Containers & Virtualization
+
+- [Docker examples](https://github.com/filecoin-project/lotus/tree/master/tools/dockers/docker-examples) 
+- https://github.com/PatHoo/filecoin-k8s
+
+- Multi-node hosting
+  - [Instructions](https://paper.dropbox.com/doc/Filecoin-Node-Hosting--Atd0D60WzK8JAEM~xodT7h1HAQ-7RBPjls1Bz6WLkT634NEN)
+  - https://github.com/openworklabs/filecoin-chart
+  - https://github.com/openworklabs/filecoin-docker
+
+## 2. Network Status
+
+Tools and resources to check status & details for the network & chain.
 
 #### Block Explorers
 
@@ -25,29 +35,26 @@ This page includes resources, tooling, and other projects built by the community
 - [Filscout.io](https://filscout.io)
 - [Filplorer](https://filplorer.com/)
 
-#### Docker Examples
-
-- [Community-contributed dockers](https://github.com/filecoin-project/lotus/tree/master/tools/dockers/docker-examples) in the lotus repo
-
-#### Kubernetes Examples
-
-- https://github.com/PatHoo/filecoin-k8s
-
-- Multi-node hosting
-  - [Instructions](https://paper.dropbox.com/doc/Filecoin-Node-Hosting--Atd0D60WzK8JAEM~xodT7h1HAQ-7RBPjls1Bz6WLkT634NEN)
-  - https://github.com/openworklabs/filecoin-chart
-  - https://github.com/openworklabs/filecoin-docker
-
 #### Chain database
 
 - [lotus-chainwatch postgres database](https://github.com/filecoin-project/lotus/tree/master/cmd/lotus-chainwatch)
+
+## 3. APIs & Developer Tools
 
 #### lotus JSON RPC tools
 
 - [Postman JSON responses sample](https://documenter.getpostman.com/view/4872192/SWLh5mUd?version=latest)
 - [JSON RPC Engine](https://www.npmjs.com/package/@openworklabs/lotus-jsonrpc-engine) (used to created the Postman example)
 
-#### Wallet tools
+## 4. Wallets
 
-- [Ledger integration library](https://github.com/Zondax/ledger-filecoin/)
-- [Standalone Filecoin transaction signing and serialization library and service](https://github.com/zondax/filecoin-rs) (in progress)
+Tools for sending and receiving FIL tokens.
+
+#### Wallets
+
+- [Ledger integration library](https://github.com/Zondax/ledger-filecoin/) for the Ledger hardware wallet
+- Glif web wallet (in progress) 
+
+#### Signing Tools
+
+- [Filecoin transaction signing and serialization library and service](https://github.com/zondax/filecoin-rs) (in progress)
