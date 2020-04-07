@@ -44,7 +44,7 @@ Tools and resources to check status & details for the network & chain.
 
 #### Chain database
 
-- [lotus-chainwatch postgres database](https://github.com/filecoin-project/lotus/tree/master/cmd/lotus-chainwatch)
+- [lotus-chainwatch](https://github.com/filecoin-project/lotus/tree/master/cmd/lotus-chainwatch) - postgres database of chain data
 
 ## 3. APIs & Developer Tools
 
