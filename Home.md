@@ -58,4 +58,4 @@ Tools for sending and receiving FIL tokens.
 
 #### Signing Tools
 
-- [Filecoin transaction signing and serialization library and service](https://github.com/zondax/filecoin-rs) (in progress) - a Rust / WASM / JSONRPC service for sending signed messages to the Filecoin network
+- [Filecoin Signing Tools](https://github.com/zondax/filecoin-rs) (in progress) - a Rust/WASM/JSONRPC service for sending signed messages to the Filecoin network
