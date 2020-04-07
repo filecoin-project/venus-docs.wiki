@@ -1,5 +1,5 @@
 # Filecoin Community Resources
-This page lists resources, tooling, and other community projects to aid you in installing, using & building on Filecoin.
+This page lists resources, tooling, and other community projects to aid in installing, using & building on Filecoin.
 
   - [1. Installation](#1-installation)
   - [2. Network Status](#2-network-status)
@@ -24,6 +24,10 @@ Resources for setting up Filecoin and connecting to a network.
   - https://github.com/openworklabs/filecoin-chart
   - https://github.com/openworklabs/filecoin-docker
 
+#### Simple Clients
+- [Starling CLI](https://starlingstorage.io/overview.html) - a user-friendly command-line client in Node.js. Designed for digital preservation settings, with REST API.
+- Web client (to come)
+
 ## 2. Network Status
 
 Tools and resources to check status & details for the network & chain.
@@ -41,10 +45,15 @@ Tools and resources to check status & details for the network & chain.
 
 ## 3. APIs & Developer Tools
 
-#### lotus JSON RPC tools
-
+#### Core API Clients
+- [js-filecoin-api-client](https://github.com/filecoin-shipyard/js-filecoin-api-client) API client for go-filecoin (compatible with 0.5.7; updates to come)
 - [Postman JSON responses sample](https://documenter.getpostman.com/view/4872192/SWLh5mUd?version=latest)
 - [JSON RPC Engine](https://www.npmjs.com/package/@openworklabs/lotus-jsonrpc-engine) (used to created the Postman example)
+
+#### Additional Tools
+
+#### REST Clients
+- [Starling REST API](https://github.com/smalldata-industries/starling-api) - RESTful API that simplifies storing, checking, and 
 
 ## 4. Wallets
 
