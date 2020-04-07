@@ -8,7 +8,7 @@ This page lists resources, tooling, and other community projects to aid you in i
 
 ## 1. Installation
 
-Resources for setting up a Filecoin node and connecting to a network
+Resources for setting up Filecoin and connecting to a network.
 
 #### Chain Sync Snapshots
 
