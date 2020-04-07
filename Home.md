@@ -3,7 +3,7 @@ This page lists resources, tooling, and other community projects to aid in insta
 
   - [1. Installation](#1-installation)
   - [2. Network Status](#2-network-status)
-  - [3. APIs & Developer Tools](#3-apis-developer-tools)
+  - [3. APIs & Developer Tools](#3-apis—developer-tools)
   - [4. Mining](#4-mining)
   - [5. Wallets](#5-wallets)
 
