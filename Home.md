@@ -53,7 +53,7 @@ Tools for sending and receiving FIL tokens.
 #### Wallets
 
 - [Ledger integration library](https://github.com/Zondax/ledger-filecoin/) for the Ledger hardware wallet
-- [Glif web wallet](https://format.network/posts/filecoin-wallet) (in progress)
+- [Glif web wallet](https://github.com/openworklabs/filecoin-web-wallet) (in progress)
 
 #### Signing Tools
 
