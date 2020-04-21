@@ -49,6 +49,7 @@ Tools and resources to check status & details for the network & chain.
 ## 3. APIs & Developer Tools
 
 #### API Clients
+- [js-lotus-client](https://github.com/filecoin-shipyard/js-lotus-client) - current WIP
 - [js-filecoin-api-client](https://github.com/filecoin-shipyard/js-filecoin-api-client) - API client for go-filecoin (compatible with 0.5.7; updates to come)
 - [JSON RPC Engine](https://www.npmjs.com/package/@openworklabs/lotus-jsonrpc-engine) | [Responses sample](https://documenter.getpostman.com/view/4872192/SWLh5mUd?version=latest) - a convenience library for interacting with the lotus implementation's JSONRPC API.
 
