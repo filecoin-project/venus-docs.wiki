@@ -19,11 +19,16 @@ Resources for setting up Filecoin and connecting to a network.
 
 - [Docker examples](https://github.com/filecoin-project/lotus/tree/master/tools/dockers/docker-examples) 
 - https://github.com/PatHoo/filecoin-k8s
+- https://github.com/cgwyx/lotus-interopnet-local
 
 - Multi-node hosting
   - [Instructions](https://paper.dropbox.com/doc/Filecoin-Node-Hosting--Atd0D60WzK8JAEM~xodT7h1HAQ-7RBPjls1Bz6WLkT634NEN)
   - https://github.com/openworklabs/filecoin-chart
   - https://github.com/openworklabs/filecoin-docker
+
+- Devnets
+  - https://github.com/textileio/lotus-devnet (with a mocked sectorbuilder)
+  - https://github.com/filecoin-project/lotus/pull/1543 
 
 #### Simple Clients
 - [Starling CLI](https://starlingstorage.io/overview.html) - a user-friendly command-line client in Node.js. Designed for digital preservation storage, with REST API.
