@@ -13,7 +13,8 @@ Resources for setting up Filecoin and connecting to a network.
 
 #### Chain Sync Snapshots
 
-- [lotus chain snapshots from Textile](https://lotus-archives.textile.io/) - for faster node syncing
+- [May 27th 2020 lotus chain snapshot] https://filecoin-chain-snapshot.s3.us-east-2.amazonaws.com/chain.car
+- [lotus chain snapshots from Textile](https://lotus-archives.textile.io/) - for faster node syncing (not recently updated)
 
 #### Containers & Virtualization
 
