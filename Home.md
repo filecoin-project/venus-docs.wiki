@@ -13,7 +13,7 @@ Resources for setting up Filecoin and connecting to a network.
 
 #### Chain Sync Snapshots
 
-- [May 27th 2020 lotus chain snapshot .car file](https://filecoin-chain-snapshot.s3.us-east-2.amazonaws.com/chain.car)
+- [May 27th 2020 lotus chain snapshot .car file](https://filecoin-chain-snapshot.s3.us-east-2.amazonaws.com/chain.car) and import using CLI `lotus daemon --import-chain xxx.car`
 - [lotus chain snapshots from Textile](https://lotus-archives.textile.io/) - for faster node syncing (not recently updated)
 
 #### Containers & Virtualization
