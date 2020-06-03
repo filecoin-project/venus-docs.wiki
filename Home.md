@@ -28,7 +28,8 @@ Resources for setting up Filecoin and connecting to a network.
   - https://github.com/openworklabs/filecoin-docker
 
 - Devnets
-  - https://github.com/textileio/lotus-devnet (with a mocked sectorbuilder)
+  - https://docs.textile.io/powergate/devnet/#run-from-docker-image<br/>
+    (has a mocked sectorbuilder for faster API usage and deal confirmation)
   - https://github.com/filecoin-project/lotus/pull/1543 
 
 #### Simple Clients
