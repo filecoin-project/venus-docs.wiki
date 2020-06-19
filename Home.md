@@ -16,6 +16,19 @@ Resources for setting up Filecoin and connecting to a network.
 - [May 27th 2020 lotus chain snapshot .car file](https://filecoin-chain-snapshot.s3.us-east-2.amazonaws.com/chain.car) and import using CLI `lotus daemon --import-chain xxx.car`
 - [lotus chain snapshots from Textile](https://lotus-archives.textile.io/) - for faster node syncing (not recently updated)
 
+#### Shared Devnets
+  - The main testnet was reset / upgraded on June 18th
+  - In addition there is a Devnet with smaller 512 MB sectors supported (vs. 32 GB sectors) for developers to try out
+       - Deployed code is under branch `interopnet (bead3bf); tag interop.6.16.0`
+       - Faucet: https://t01000.miner.interopnet.kittyhawk.wtf
+       - Slack [announcement](https://filecoinproject.slack.com/archives/CPFTWMY7N/p1592345686054100)
+
+#### Local Devnets (on your local machine)
+   - https://lotu.sh/en+setup-local-dev-net
+   - https://docs.textile.io/powergate/devnet/#run-from-docker-image<br/>
+    (has a mocked sectorbuilder for faster API usage and deal confirmation)
+
+
 #### Containers & Virtualization
 
 - [Docker examples](https://github.com/filecoin-project/lotus/tree/master/tools/dockers/docker-examples) 
@@ -26,11 +39,6 @@ Resources for setting up Filecoin and connecting to a network.
   - [Instructions](https://paper.dropbox.com/doc/Filecoin-Node-Hosting--Atd0D60WzK8JAEM~xodT7h1HAQ-7RBPjls1Bz6WLkT634NEN)
   - https://github.com/openworklabs/filecoin-chart
   - https://github.com/openworklabs/filecoin-docker
-
-- Devnets
-  - https://docs.textile.io/powergate/devnet/#run-from-docker-image<br/>
-    (has a mocked sectorbuilder for faster API usage and deal confirmation)
-  - https://github.com/filecoin-project/lotus/pull/1543 
 
 #### Simple Clients
 - [Starling CLI](https://starlingstorage.io/overview.html) - a user-friendly command-line client in Node.js. Designed for digital preservation storage, with REST API.
