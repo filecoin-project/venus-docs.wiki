@@ -11,11 +11,6 @@ This page lists resources, tooling, and other community projects to aid in insta
 
 Resources for setting up Filecoin and connecting to a network.
 
-#### Chain Sync Snapshots
-
-- [May 27th 2020 lotus chain snapshot .car file](https://filecoin-chain-snapshot.s3.us-east-2.amazonaws.com/chain.car) and import using CLI `lotus daemon --import-chain xxx.car`
-- [lotus chain snapshots from Textile](https://lotus-archives.textile.io/) - for faster node syncing (not recently updated)
-
 #### Shared Devnets
   - The main testnet was reset / upgraded on June 18th
   - In addition there is a Devnet with smaller 512 MB sectors supported (vs. 32 GB sectors) for developers to try out
