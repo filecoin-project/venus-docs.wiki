@@ -63,7 +63,7 @@ Tools and resources to check status & details for the network & chain.
 - [JSON RPC Engine](https://www.npmjs.com/package/@openworklabs/lotus-jsonrpc-engine) | [Responses sample](https://documenter.getpostman.com/view/4872192/SWLh5mUd?version=latest) - a convenience library for interacting with the lotus implementation's JSONRPC API.
 
 #### Additional Tools
-- [Powergate](https://docs.textile.io/powergate/) - helper tools for checking miner reputation, making and watching deals, and more
+- [Powergate](https://docs.textile.io/powergate/)  tools for making / watching deals and more
 
 #### REST Clients
 - [Starling REST API](https://github.com/smalldata-industries/starling-api) - RESTful API that simplifies storing data
