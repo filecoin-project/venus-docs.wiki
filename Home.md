@@ -70,6 +70,7 @@ Tools and resources to check status & details for the network & chain.
 - [Starling REST API](https://github.com/smalldata-industries/starling-api) - RESTful API that simplifies storing data
 
 ## 4. Mining
+- [Filecoin Discover Store](https://store.filecoin-discover.com/) ([more info](https://filecoin.io/blog/offline-data-transfer-for-large-scale-data/))
 - [Hactar](https://www.hactar.app/) - analytics for your Filecoin miner node
 
 ## 5. Wallets
