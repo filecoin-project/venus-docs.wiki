@@ -35,10 +35,6 @@ Resources for setting up Filecoin and connecting to a network.
   - https://github.com/openworklabs/filecoin-chart
   - https://github.com/openworklabs/filecoin-docker
 
-#### Simple Clients
-- [Starling CLI](https://starlingstorage.io/overview.html) - a user-friendly command-line client in Node.js. Designed for digital preservation storage, with REST API.
-- Web client (to come)
-
 ## 2. Network Status
 
 Tools and resources to check status & details for the network & chain.
@@ -67,6 +63,10 @@ Tools and resources to check status & details for the network & chain.
 
 #### REST Clients
 - [Starling REST API](https://github.com/smalldata-industries/starling-api) - RESTful API that simplifies storing data
+
+#### Simple Clients
+- [Starling CLI](https://starlingstorage.io/overview.html) - a user-friendly command-line client in Node.js. Designed for digital preservation storage, with REST API.
+- Filecoin Client (to come)
 
 ## 4. Mining
 - [Filecoin Discover Store](https://store.filecoin-discover.com/) ([more info](https://filecoin.io/blog/offline-data-transfer-for-large-scale-data/))
