@@ -16,6 +16,7 @@ Resources for setting up Filecoin and connecting to a network.
   - In addition there is a Devnet with smaller 512 MB sectors supported (vs. 32 GB sectors) for developers to try out
        - Deployed code is under branch `interopnet (bead3bf); tag interop.6.16.0`
        - Faucet: https://t01000.miner.interopnet.kittyhawk.wtf
+       - Explorer: https://interopnet.filscan.io
        - Slack [announcement](https://filecoinproject.slack.com/archives/CPFTWMY7N/p1592345686054100)
 
 #### Local Devnets (on your local machine)
