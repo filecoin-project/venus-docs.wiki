@@ -87,4 +87,5 @@ Tools for sending and receiving FIL tokens.
 
 #### Signing Tools
 
-- [Filecoin Signing Tools](https://github.com/zondax/filecoin-rs) (in progress) - a Rust/WASM/JSONRPC service for sending signed messages to the network
+- [Filecoin Signing Tools](https://github.com/Zondax/filecoin-signing-tools) - a pure JS or Rust/WASM/JSONRPC library for creating signed messages apart from a node
+    - (Also available on npm at [@zondax/filecoin-signing-tools](https://www.npmjs.com/package/@zondax/filecoin-signing-tools))
