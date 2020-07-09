@@ -49,6 +49,7 @@ Tools and resources to check status & details for the network & chain.
 - [Filscout.io](https://filscout.io)
 - [Filplorer](https://filplorer.com/)
 - [1475 Explorer](https://1475ipfs.com/#/blockBrowser)
+- [Filfox](https://filfox.io/)
 
 #### Chain database
 
