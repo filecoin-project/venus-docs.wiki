@@ -35,6 +35,7 @@ Resources for setting up Filecoin and connecting to a network.
   - [Instructions](https://paper.dropbox.com/doc/Filecoin-Node-Hosting--Atd0D60WzK8JAEM~xodT7h1HAQ-7RBPjls1Bz6WLkT634NEN)
   - https://github.com/openworklabs/filecoin-chart
   - https://github.com/openworklabs/filecoin-docker
+  - [lotus on Docker Hub](https://hub.docker.com/r/openworklabs/lotus/tags)
 
 ## 2. Network Status
 
