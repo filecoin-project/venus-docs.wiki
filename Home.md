@@ -83,11 +83,15 @@ Tools for sending and receiving FIL tokens.
 
 #### Wallets
 
-- [Ledger integration library](https://github.com/Zondax/ledger-filecoin/) - for developers of wallets or applications wishing to integrate with the Ledger hardware device
-- [Glif web wallet](https://github.com/openworklabs/filecoin-web-wallet) (in progress) - web wallet built with Next.js that supports sending & receiving FIL from a Ledger device
-- Mobile wallets (to come)
+- [Glif web wallet](https://github.com/openworklabs/filecoin-web-wallet) (in progress) - web wallet that supports sending & receiving FIL, also integrated with a Ledger HW device (uses filecoin-signing-tools lib below)
+- Filecoin has been [merged with](https://github.com/trustwallet/wallet-core/pull/811) [Trust Wallet](https://trustwallet.com/) and this will likely be available at mainnet
 
 #### Signing Tools
 
 - [Filecoin Signing Tools](https://github.com/Zondax/filecoin-signing-tools) - a pure JS or Rust/WASM/JSONRPC library for creating signed messages apart from a node
     - (Also available on npm at [@zondax/filecoin-signing-tools](https://www.npmjs.com/package/@zondax/filecoin-signing-tools))
+    - Supports [Ledger hardware device integration](https://github.com/Zondax/ledger-filecoin/)
+
+#### Coming 
+
+- A [Filecoin MetaMask SNAP Plugin](https://github.com/NodeFactoryIo/filecoin-metamask-snap) is currently in development
