@@ -60,7 +60,8 @@ Tools and resources to check status & details for the network & chain.
 
 #### API Clients
 - [js-lotus-client](https://github.com/filecoin-shipyard/js-lotus-client) - current WIP - or try Powergate below
-- [JSON RPC Engine](https://www.npmjs.com/package/@openworklabs/lotus-jsonrpc-engine) | [Responses sample](https://documenter.getpostman.com/view/4872192/SWLh5mUd?version=latest) - a convenience library for interacting with the lotus implementation's JSONRPC API.
+- [JSON RPC Engine](https://www.npmjs.com/package/@openworklabs/lotus-jsonrpc-engine)
+- [lotus JSON RPC Postman sample](https://documenter.getpostman.com/view/4872192/SWLh5mUd?version=latest) - this Postman doc focuses on calls needed for wallets only
 - [filecoin-ruby](https://github.com/subvisual/filecoin-ruby) - interface to lotus Filecoin in Ruby
 
 #### Additional Tools
