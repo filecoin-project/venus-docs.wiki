@@ -31,7 +31,8 @@ Resources for setting up Filecoin and connecting to a network.
 - https://github.com/PatHoo/filecoin-k8s
 - https://github.com/cgwyx/lotus-interopnet-local
 
-- Multi-node hosting
+#### Node endpoint hosting scripts
+
   - [Instructions](https://paper.dropbox.com/doc/Filecoin-Node-Hosting--Atd0D60WzK8JAEM~xodT7h1HAQ-7RBPjls1Bz6WLkT634NEN)
   - https://github.com/openworklabs/filecoin-chart
   - https://github.com/openworklabs/filecoin-docker
