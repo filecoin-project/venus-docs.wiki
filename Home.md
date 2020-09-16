@@ -88,6 +88,7 @@ Tools for sending and receiving FIL tokens.
 
 - [Glif web wallet](https://github.com/openworklabs/filecoin-web-wallet) (in progress) - web wallet that supports sending & receiving FIL, also integrated with a Ledger HW device (uses filecoin-signing-tools lib below)
 - Filecoin has been [merged with](https://github.com/trustwallet/wallet-core/pull/811) [Trust Wallet](https://trustwallet.com/) and this will likely be available at mainnet
+- [FilSnap MetaMask Plugin](https://filsnap.netlify.app/) - MetaMask has a new plugin system called [Snaps](https://github.com/MetaMask/metamask-snaps-beta/wiki) currently still in beta
 
 #### Signing Tools
 
