@@ -95,6 +95,7 @@ Tools for sending and receiving FIL tokens.
 - [Filecoin Signing Tools](https://github.com/Zondax/filecoin-signing-tools) - a pure JS or Rust/WASM/JSONRPC library for creating signed messages apart from a node
     - (Also available on npm at [@zondax/filecoin-signing-tools](https://www.npmjs.com/package/@zondax/filecoin-signing-tools))
     - Supports [Ledger hardware device integration](https://github.com/Zondax/ledger-filecoin/)
+    - Support for payment channels is also being added
 
 #### Coming 
 
