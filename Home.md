@@ -11,13 +11,15 @@ This page lists resources, tooling, and other community projects to aid in insta
 
 Resources for setting up Filecoin and connecting to a network.
 
+#### Current Testnet
+  - See https://docs.filecoin.io/build/onboard-testnet/#join-the-testnet for more info
+
 #### Shared Devnets
-  - The main testnet was reset / upgraded on June 18th
-  - In addition there is a Devnet with smaller 512 MB sectors supported (vs. 32 GB sectors) for developers to try out
-       - Deployed code is under branch `interopnet (bead3bf); tag interop.6.16.0`
-       - Faucet: https://t01000.miner.interopnet.kittyhawk.wtf
-       - Explorer: https://interopnet.filscan.io
-       - Slack [announcement](https://filecoinproject.slack.com/archives/CPFTWMY7N/p1592345686054100)
+  - Visit [network.filecoin.io](https://network.filecoin.io) for info on all Filecoin networks
+  - Storage app testing is possible on the current **Testnet** with [these miners auto-accepting storage deals](https://docs.filecoin.io/build/onboard-testnet/#join-the-testnet)
+  - **Nerpa** is a devnet for developers that has smaller 512MB sectors that can seal in ~25 min
+     - for udpates join [#fil-net-nerpa](https://filecoinproject.slack.com/archives/C016VJSJNTH) channel in [Filecoin Community Slack](filecoin.io/slack)
+  - **Butterfly** is a devnet for protocol engineers testing latest code and may be reset at any time
 
 #### Local Devnets (on your local machine)
    - https://lotu.sh/en+setup-local-dev-net
@@ -26,17 +28,16 @@ Resources for setting up Filecoin and connecting to a network.
 
 
 #### Containers & Virtualization
-
-- [Docker examples](https://github.com/filecoin-project/lotus/tree/master/tools/dockers/docker-examples) 
-- https://github.com/PatHoo/filecoin-k8s
-- https://github.com/cgwyx/lotus-interopnet-local
+  - Docker Hub images:
+    - https://hub.docker.com/r/openworklabs/lotus
+    - https://hub.docker.com/r/ognots/lotus
+    - https://hub.docker.com/r/textile/lotus
 
 #### Multi-Node endpoint hosting scripts 
   - For running a scalable node cluster of remote JSON RPC API endpoints
   - [Instructions](https://paper.dropbox.com/doc/Filecoin-Node-Hosting--Atd0D60WzK8JAEM~xodT7h1HAQ-7RBPjls1Bz6WLkT634NEN)
   - https://github.com/openworklabs/filecoin-chart
   - https://github.com/openworklabs/filecoin-docker
-  - [lotus on Docker Hub](https://hub.docker.com/r/openworklabs/lotus/tags)
 
 ## 2. Network Status
 
