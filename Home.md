@@ -1,30 +1,29 @@
 # Filecoin Community Resources
 This page lists resources, tooling, and other community projects to aid in installing, using & building on Filecoin.
 
-  - [1. Installation](#1-installation)
+  - [1. Join a Network](#1-join-a-network)
   - [2. Network Status](#2-network-status)
   - [3. APIs & Developer Tools](#3-apis--developer-tools)
   - [4. Mining](#4-mining)
   - [5. Wallets](#5-wallets)
 
-## 1. Installation
+## 1. Join a Network
 
 Resources for setting up Filecoin and connecting to a network.
 
-#### Current Testnet
-  - See https://docs.filecoin.io/build/onboard-testnet/#join-the-testnet for more info
+#### Testnet
+  - See [**Join the Network** in Filecoin Docs](https://docs.filecoin.io/build/onboard-testnet/#join-the-testnet) for more info
 
 #### Shared Devnets
-  - Visit [network.filecoin.io](https://network.filecoin.io) for info on all Filecoin networks
-  - Storage app testing is possible on the current **Testnet** with [these miners auto-accepting storage deals](https://docs.filecoin.io/build/onboard-testnet/#join-the-testnet)
-  - **Nerpa** is a devnet for developers that has smaller 512MB sectors that can seal in ~25 min
-     - for udpates join [#fil-net-nerpa](https://filecoinproject.slack.com/archives/C016VJSJNTH) channel in [Filecoin Community Slack](filecoin.io/slack)
-  - **Butterfly** is a devnet for protocol engineers testing latest code and may be reset at any time
+  - [**Network.filecoin.io**](https://network.filecoin.io)
+      - list of all current Filecoin networks including devnets optimized for testing
+      - **Nerpa** is a devnet for developers with smaller 512MB sectors that can seal in ~25 min - [#fil-net-nerpa-announce](https://filecoinproject.slack.com/archives/C016VJSJNTH) in [Filecoin Slack](filecoin.io/slack) 
+      - **Butterfly** is a devnet for protocol engineers testing latest code and may be reset at any time - [#fil-net-butterfly-announce](https://filecoinproject.slack.com/archives/C016VJSJNTH) in [Filecoin Slack](filecoin.io/slack)
 
 #### Local Devnets (on your local machine)
-   - https://lotu.sh/en+setup-local-dev-net
-   - https://docs.textile.io/powergate/devnet/#run-from-docker-image<br/>
-    (has a mocked sectorbuilder for faster API usage and deal confirmation)
+   - See [**Run a Local Devnet** in Filecoin Docs](https://docs.filecoin.io/build/local-devnet/)
+   - Or [Textile's Local Devnet with mocked sectorbuilder](https://docs.textile.io/powergate/localnet/#localnet-with-lotus-client)
+       - has a mocked sectorbuilder for faster API usage and deal confirmation
 
 
 #### Containers & Virtualization
@@ -34,8 +33,7 @@ Resources for setting up Filecoin and connecting to a network.
     - https://hub.docker.com/r/textile/lotus
 
 #### Multi-Node endpoint hosting scripts 
-  - For running a scalable node cluster of remote JSON RPC API endpoints
-  - [Instructions](https://paper.dropbox.com/doc/Filecoin-Node-Hosting--Atd0D60WzK8JAEM~xodT7h1HAQ-7RBPjls1Bz6WLkT634NEN)
+  - For running a node cluster of Lotus JSON RPC API endpoints
   - https://github.com/openworklabs/filecoin-chart
   - https://github.com/openworklabs/filecoin-docker
 
@@ -44,7 +42,7 @@ Resources for setting up Filecoin and connecting to a network.
 Tools and resources to check status & details for the network & chain.
 
 #### Network Stats
-- [Testnet Stats Dashboard](https://stats.testnet.filecoin.io/) - uses Grafana + InfluxDB
+- [Network Stats Dashboard](https://stats.testnet.filecoin.io/) - uses Grafana + InfluxDB
 
 #### Block Explorers
 
@@ -54,30 +52,33 @@ Tools and resources to check status & details for the network & chain.
 - [1475 Explorer](https://1475ipfs.com/#/blockBrowser)
 - [Filfox](https://filfox.io/)
 
-#### Chain database
+#### Chain Data & Monitoring
 
-- [lotus-chainwatch](https://github.com/filecoin-project/lotus/tree/master/cmd/lotus-chainwatch) - Postgres database of chain data
+- [Sentinel](https://github.com/filecoin-project/sentinel)
+- [Slate-Sentinel API](https://sentinel.slate.host/)
 
 ## 3. APIs & Developer Tools
 
 #### API Clients
-- [js-lotus-client](https://github.com/filecoin-shipyard/js-lotus-client) - current WIP - or try Powergate below
-- [JSON RPC Engine](https://www.npmjs.com/package/@openworklabs/lotus-jsonrpc-engine)
-- [lotus JSON RPC Postman sample](https://documenter.getpostman.com/view/4872192/SWLh5mUd?version=latest) - focuses on calls needed for wallets only
+- [filecoin.js](https://github.com/filecoin-shipyard/filecoin.js) - actively developed JS library for the Lotus JSON RPC API
+- [js-lotus-client](https://github.com/filecoin-shipyard/js-lotus-client) - (not updated since end of July)
+- [lotus JSON RPC Postman sample](https://documenter.getpostman.com/view/4872192/SWLh5mUd?version=latest) - shows wallet calls only
 - [filecoin-ruby](https://github.com/subvisual/filecoin-ruby) - interface to lotus Filecoin in Ruby
 
 #### Additional Tools
-- [Powergate](https://docs.textile.io/powergate/) - tools for making / watching deals, fast retrieval and more
+- [**Powergate**](https://docs.textile.io/powergate/) - leverages IPFS alongside Filecoin for hot storage and retrieval + storage deal helpers deals and more
 
 #### REST Clients
-- [Starling REST API](https://github.com/smalldata-industries/starling-api) - RESTful API that simplifies storing data
+- [Starling Storage REST API + CLI](https://github.com/smalldata-industries/starling-api) - RESTful API + Node.js CLI that simplifies storing data for preservation use cases - visit [Starlingstorage.io](https://starlingstorage.io/)
 
-#### Simple Clients
-- [Starling CLI](https://starlingstorage.io/overview.html) - a user-friendly command-line client in Node.js. Designed for digital preservation storage, with REST API.
-- Filecoin Client (to come)
+#### Storage Client Applications
+- [**Slate**](https://slate.host/)
+    - a file-sharing client and network to collect, organize, and link files together 
+    - listed on [Product Hunt here](https://www.producthunt.com/posts/slate-f195dcdd-18e2-4dc2-8c70-45208ccbb862)
 
 ## 4. Mining
-- [Filecoin Discover Store](https://store.filecoin-discover.com/) ([more info](https://filecoin.io/blog/offline-data-transfer-for-large-scale-data/))
+- [Filecoin Discover Store](https://store.filecoin-discover.com/)
+    - where Storage miners can buy hard drives with offline data filled with important datasets - ([blog post](https://filecoin.io/blog/offline-data-transfer-for-large-scale-data/))
 - [Mining Benchmarks](https://filecoin-benchmarks.on.fleek.co/)
 - [Hactar](https://www.hactar.app/) - analytics for your Filecoin miner node
 
@@ -87,18 +88,14 @@ Tools for sending and receiving FIL tokens.
 
 #### Wallets
 
-- [Glif web wallet](https://github.com/openworklabs/filecoin-web-wallet) (in progress) - web wallet that supports sending & receiving FIL, also integrated with a Ledger HW device (uses filecoin-signing-tools lib below)
-- Filecoin has been [merged with](https://github.com/trustwallet/wallet-core/pull/811) [Trust Wallet](https://trustwallet.com/) and this will likely be available at mainnet
+- [Glif web wallet](https://github.com/openworklabs/filecoin-web-wallet) - web wallet that supports sending & receiving FIL, also integrated with a Ledger HW device (uses [filecoin-signing-tools lib](https://github.com/Zondax/filecoin-signing-tools) below)
+- Filecoin has been [added to](https://github.com/trustwallet/wallet-core/pull/811) [Trust Wallet](https://trustwallet.com/) and this will likely be available at mainnet
 - [FilSnap MetaMask Plugin](https://filsnap.netlify.app/) - MetaMask has a new plugin system called [Snaps](https://github.com/MetaMask/metamask-snaps-beta/wiki) currently still in beta that developers can try out
-- A [Filecoin lightwallet example is in a new Filecoin JS library in progress here](https://github.com/Digital-MOB-Filecoin/filecoin.js)
+- A [Filecoin lightwallet example is in the Filecoin.js library](https://github.com/filecoin-shipyard/filecoin.js)
 
-#### Signing Tools
+#### Remote Signing Tools
 
 - [Filecoin Signing Tools](https://github.com/Zondax/filecoin-signing-tools) - a pure JS or Rust/WASM/JSONRPC library for creating signed messages apart from a node
     - (Also available on npm at [@zondax/filecoin-signing-tools](https://www.npmjs.com/package/@zondax/filecoin-signing-tools))
-    - Supports [Ledger hardware device integration](https://github.com/Zondax/ledger-filecoin/)
-    - Support for payment channels is also being added
+    - Supports [Ledger hardware device integration](https://github.com/Zondax/ledger-filecoin/) and payment channels ([paych demo example](https://github.com/mgoelzer/zondax-pch-demo))
 
-#### Coming 
-
-- A [Filecoin MetaMask SNAP Plugin](https://github.com/NodeFactoryIo/filecoin-metamask-snap) is currently in development
