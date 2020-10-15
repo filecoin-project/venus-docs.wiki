@@ -56,6 +56,8 @@ Tools and resources to check status & details for the network & chain.
 
 - [Sentinel](https://github.com/filecoin-project/sentinel)
 - [Slate-Sentinel API](https://sentinel.slate.host/)
+- [Gasoline](https://nikkolasg.github.io/gasoline/)
+  - Shows the distribution of gas and Tx types in average from the last epochs 
 
 ## 3. APIs & Developer Tools
 
