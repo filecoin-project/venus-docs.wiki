@@ -77,6 +77,8 @@ Tools and resources to check status & details for the network & chain.
     - listed on [Product Hunt here](https://www.producthunt.com/posts/slate-f195dcdd-18e2-4dc2-8c70-45208ccbb862)
 
 ## 4. Mining
+- [SpaceGap](https://spacegap.github.io/)
+  - shows storage proof deadlines and sector details for the top 50 miners
 - [Filecoin Discover Store](https://store.filecoin-discover.com/)
     - where Storage miners can buy hard drives with offline data filled with important datasets - ([blog post](https://filecoin.io/blog/offline-data-transfer-for-large-scale-data/))
 - [Mining Benchmarks](https://filecoin-benchmarks.on.fleek.co/)
