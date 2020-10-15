@@ -63,7 +63,7 @@ Tools and resources to check status & details for the network & chain.
 - [Gasoline](https://nikkolasg.github.io/gasoline/)
   - Shows the distribution of gas and Tx types in average from the last epochs 
 - [Statediff](https://node.glif.io/space07/statediff/rpc/)
-  - Uses [filecoin-project/statediff](https://github.com/filecoin-project/statediff to explore and compare changes to Filecoin chain state
+  - Uses [filecoin-project/statediff](https://github.com/filecoin-project/statediff) to explore and compare changes to Filecoin chain state
   - Also see [keyko-io/filecoin-verifier-tools](https://github.com/keyko-io/filecoin-verifier-tools) for a JS tool for the state HAMT
 
 ## 3. APIs & Developer Tools
