@@ -7,6 +7,10 @@ This page lists resources, tooling, and other community projects to aid in insta
   - [4. Mining](#4-mining)
   - [5. Wallets](#5-wallets)
 
+## About the Protocol
+- [Filecoin Specification](https://spec.filecoin.io/)
+- [Filecoin Docs](https://docs.filecoin.io)
+
 ## 1. Join a Network
 
 Resources for setting up Filecoin and connecting to a network.
@@ -58,6 +62,9 @@ Tools and resources to check status & details for the network & chain.
 - [Slate-Sentinel API](https://sentinel.slate.host/)
 - [Gasoline](https://nikkolasg.github.io/gasoline/)
   - Shows the distribution of gas and Tx types in average from the last epochs 
+- [Statediff](https://node.glif.io/space07/statediff/rpc/)
+  - Uses [filecoin-project/statediff](https://github.com/filecoin-project/statediff to explore and compare changes to Filecoin chain state
+  - Also see [keyko-io/filecoin-verifier-tools](https://github.com/keyko-io/filecoin-verifier-tools) for a JS tool for the state HAMT
 
 ## 3. APIs & Developer Tools
 
@@ -68,7 +75,7 @@ Tools and resources to check status & details for the network & chain.
 - [filecoin-ruby](https://github.com/subvisual/filecoin-ruby) - interface to lotus Filecoin in Ruby
 
 #### Additional Tools
-- [**Powergate**](https://docs.textile.io/powergate/) - leverages IPFS alongside Filecoin for hot storage and retrieval + storage deal helpers deals and more
+- [**Powergate**](https://docs.textile.io/powergate/) - leverages IPFS alongside Filecoin for hot storage and retrieval + storage deal helpers deals and more - **_Recommended_**
 
 #### REST Clients
 - [Starling Storage REST API + CLI](https://github.com/smalldata-industries/starling-api) - RESTful API + Node.js CLI that simplifies storing data for preservation use cases - visit [Starlingstorage.io](https://starlingstorage.io/)
