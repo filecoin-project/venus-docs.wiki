@@ -81,6 +81,11 @@ Tools and resources to check status & details for the network & chain.
 #### Additional Tools
 - [**Powergate**](https://docs.textile.io/powergate/) - leverages IPFS alongside Filecoin for hot storage and retrieval + storage deal helpers deals and more - **_Recommended_**
 
+Developer Tools
+- [js-rle](https://github.com/willscott/js-rle) - RLE+ Spec. Learn about [rle-bitset-encoding in the Filecoin Spec](https://spec.filecoin.io/#section-appendix.data_structures.rle-bitset-encoding)
+
+
+
 #### REST Clients
 - [Starling Storage REST API + CLI](https://github.com/smalldata-industries/starling-api) - RESTful API + Node.js CLI that simplifies storing data for preservation use cases - visit [Starlingstorage.io](https://starlingstorage.io/)
 
