@@ -67,8 +67,14 @@ Tools and resources to check status & details for the network & chain.
   - Also see [keyko-io/filecoin-verifier-tools](https://github.com/keyko-io/filecoin-verifier-tools) for a JS tool for the state HAMT
 - [Gasoline](https://nikkolasg.github.io/gasoline/)
   - Shows the distribution of gas and Tx types in average from the last epochs
+
+#### Storage Status
 - [CID Checker at filecoin.tools](https://filecoin.tools)
   - Shows information about stored CIDs
+- [Deals list at filfox.io](https://filfox.info/en/deal)
+
+#### GraphQL Explorer for the Filecoin Chain
+- https://node.glif.io/service/statediff/graphql.html
 
 ## 3. APIs & Developer Tools
 
