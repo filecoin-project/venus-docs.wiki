@@ -17,6 +17,13 @@ This page lists resources, tooling, and other community projects to aid in insta
 
 Resources for setting up Filecoin and connecting to a network.
 
+Node Implementations
+  - [Lotus](https://github.com/filecoin-project/lotus) - _**Recommended**_ - most advanced implementation and [security audited](https://spec.filecoin.io/#section-intro.implementations-status) 
+  - Other implementations in progress:
+     - [Fuhon](https://github.com/filecoin-project/cpp-filecoin)
+     - [Forest](https://github.com/ChainSafe/forest)
+     - [Venus](https://github.com/filecoin-project/venus) (formerly go-filecoin)
+
 #### Testnet
   - See [**Join the Network** in Filecoin Docs](https://docs.filecoin.io/build/onboard-testnet/#join-the-testnet) for more info
 
