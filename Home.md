@@ -64,7 +64,7 @@ Tools and resources to check status & details for the network & chain.
   - shows storage proof deadlines and sector details for the top 50 miners
 - [Sentinel](https://github.com/filecoin-project/sentinel) & [Sentinel-Visor](https://github.com/filecoin-project/sentinel-visor)
 - [Slate-Sentinel API](https://sentinel.slate.host/)
-- [Filecoin Chain GraphQL Tool](https://node.glif.io/service/statediff/graphql.html) - see Docs tab for query info
+- [GraphQL Explorer for Filecoin Chain](https://node.glif.io/service/statediff/graphql.html) - see Docs tab for query info
 - [Statediff](https://node.glif.io/space07/statediff/rpc/)
   - Uses [filecoin-project/statediff](https://github.com/filecoin-project/statediff) to explore and compare changes to Filecoin chain state
   - Also see [keyko-io/filecoin-verifier-tools](https://github.com/keyko-io/filecoin-verifier-tools) for a JS tool for the state HAMT
@@ -76,8 +76,6 @@ Tools and resources to check status & details for the network & chain.
   - Shows information about stored CIDs
 - [Deals list at filfox.io](https://filfox.info/en/deal)
 
-#### GraphQL Explorer for the Filecoin Chain
-- https://node.glif.io/service/statediff/graphql.html
 
 ## 3. APIs & Developer Tools
 
