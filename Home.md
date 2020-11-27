@@ -62,8 +62,9 @@ Tools and resources to check status & details for the network & chain.
 
 - [SpaceGap](https://spacegap.github.io/)
   - shows storage proof deadlines and sector details for the top 50 miners
-- [Sentinel](https://github.com/filecoin-project/sentinel)
+- [Sentinel](https://github.com/filecoin-project/sentinel) & [Sentinel-Visor](https://github.com/filecoin-project/sentinel-visor)
 - [Slate-Sentinel API](https://sentinel.slate.host/)
+- [Filecoin Chain GraphQL Tool](https://node.glif.io/service/statediff/graphql.html) - see Docs tab for query info
 - [Statediff](https://node.glif.io/space07/statediff/rpc/)
   - Uses [filecoin-project/statediff](https://github.com/filecoin-project/statediff) to explore and compare changes to Filecoin chain state
   - Also see [keyko-io/filecoin-verifier-tools](https://github.com/keyko-io/filecoin-verifier-tools) for a JS tool for the state HAMT
