@@ -10,6 +10,8 @@ This page lists resources, tooling, and other community projects to aid in insta
 ## About the Protocol
 - [Filecoin Specification](https://spec.filecoin.io/)
 - [Filecoin Docs](https://docs.filecoin.io)
+- [Engineering Filecoin's Economy](https://filecoin.io/2020-engineering-filecoins-economy-en.pdf) - See page 12 for Fil+ & sector info
+- [Filecoin Plus](https://filecoinplus.on.fleek.co/)
 
 ## 1. Join a Network
 
