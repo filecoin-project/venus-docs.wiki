@@ -69,7 +69,7 @@ Tools and resources to check status & details for the network & chain.
 
 - [SpaceGap](https://spacegap.github.io/)
   - shows storage proof deadlines and sector details for the top 50 miners
-- [Sentinel](https://github.com/filecoin-project/sentinel) & [Sentinel-Visor](https://github.com/filecoin-project/sentinel-visor)
+- [Sentinel](https://github.com/filecoin-project/sentinel) & [Sentinel-Visor](https://github.com/filecoin-project/sentinel-visor) - large network historical data monitoring infrastructure
 - [Slate-Sentinel API](https://sentinel.slate.host/)
 - [GraphQL Explorer for Filecoin Chain](https://node.glif.io/service/statediff/graphql.html) - see Docs tab for query info
 - [Statediff](https://node.glif.io/space07/statediff/rpc/)
@@ -77,6 +77,12 @@ Tools and resources to check status & details for the network & chain.
   - Also see [keyko-io/filecoin-verifier-tools](https://github.com/keyko-io/filecoin-verifier-tools) for a JS tool for the state HAMT
 - [Gasoline](https://nikkolasg.github.io/gasoline/)
   - Shows the distribution of gas and Tx types in average from the last epochs
+
+#### Chain Ingest Tools
+- [Sentinel-Visor](https://github.com/filecoin-project/sentinel-visor) - has custom hooks into the VM of Lotus for parsing chain data
+- https://www.npmjs.com/package/filecoin-chaininfo - deals only with data extraction and it can be used by any application
+- More links coming soon
+
 
 #### Storage Status
 - [CID Checker at filecoin.tools](https://filecoin.tools)
