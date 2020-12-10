@@ -85,6 +85,8 @@ Tools and resources to check status & details for the network & chain.
 
 
 #### Storage Status
+- [**Filecoin Storage Stats**](https://storage.filecoin.io/)
+- [Filstats](https://filstats.com/) - general statistics
 - [CID Checker at filecoin.tools](https://filecoin.tools)
   - Shows information about stored CIDs
 - [Deals list at filfox.io](https://filfox.info/en/deal)
