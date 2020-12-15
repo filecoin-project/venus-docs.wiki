@@ -50,8 +50,12 @@ Node Implementations
 
 #### Multi-Node endpoint hosting scripts 
   - For running a node cluster of Lotus JSON RPC API endpoints
-  - https://github.com/openworklabs/filecoin-chart
+  - https://github.com/openworklabs/filecoin-chart (k8 cluster)
   - https://github.com/openworklabs/filecoin-docker
+
+#### Filecoin RPC Proxy Cache
+
+  - [filecoin-rpc-proxy](https://github.com/protofire/filecoin-rpc-proxy) - cache any [JSON RPC API](https://docs.filecoin.io/reference/lotus-api/) request to reduce request load
 
 ## 2. Network Status
 
