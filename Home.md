@@ -17,6 +17,8 @@ This page lists resources, tooling, and other community projects to aid in insta
 
 Resources for setting up Filecoin and connecting to a network.
 
+  - [network.filecoin.io](https://network.filecoin.io) - network overview
+
 Node Implementations
   - [Lotus](https://github.com/filecoin-project/lotus) - _**Recommended**_ - most advanced implementation and [security audited](https://spec.filecoin.io/#section-intro.implementations-status) 
   - Other implementations in progress:
@@ -28,7 +30,7 @@ Node Implementations
   - See [**Join the Network** in Filecoin Docs](https://docs.filecoin.io/build/onboard-testnet/#join-the-testnet) for more info
 
 #### Shared Devnets
-  - [**Network.filecoin.io**](https://network.filecoin.io)
+  - [**network.filecoin.io**](https://network.filecoin.io)
       - list of all current Filecoin networks including devnets optimized for testing
       - **Nerpa** is a devnet for developers with smaller 512MB sectors that can seal in ~25 min - [#fil-net-nerpa-announce](https://filecoinproject.slack.com/archives/C016VJSJNTH) in [Filecoin Slack](filecoin.io/slack) 
       - **Butterfly** is a devnet for protocol engineers testing latest code and may be reset at any time - [#fil-net-butterfly-announce](https://filecoinproject.slack.com/archives/C016VJSJNTH) in [Filecoin Slack](filecoin.io/slack)
