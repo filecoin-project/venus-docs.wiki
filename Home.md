@@ -32,6 +32,7 @@ Node Implementations
 #### Shared Devnets
   - [**network.filecoin.io**](https://network.filecoin.io)
       - list of all current Filecoin networks including devnets optimized for testing
+      - **Calibration** is the largest testnet
       - **Nerpa** is a devnet for developers with smaller 512MB sectors that can seal in ~25 min - [#fil-net-nerpa-announce](https://filecoinproject.slack.com/archives/C016VJSJNTH) in [Filecoin Slack](filecoin.io/slack) 
       - **Butterfly** is a devnet for protocol engineers testing latest code and may be reset at any time - [#fil-net-butterfly-announce](https://filecoinproject.slack.com/archives/C016VJSJNTH) in [Filecoin Slack](filecoin.io/slack)
 
