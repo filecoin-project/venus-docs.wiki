@@ -130,6 +130,8 @@ Tools and resources to check status & details for the network & chain.
 ## 4. Mining
 - [SpaceGap](https://spacegap.github.io/)
   - shows storage proof deadlines and sector details for the top 50 miners
+- [Lotus Farcaster](https://github.com/s0nik42/lotus-farcaster) - Prometheus, Grafana and Python monitoring dashboard
+- [Filecoin Plus Verified Data Program](https://github.com/filecoin-project/filecoin-plus-client-onboarding)
 - [Filecoin Discover Store](https://store.filecoin-discover.com/)
     - where Storage miners can buy hard drives with offline data filled with important datasets - ([blog post](https://filecoin.io/blog/offline-data-transfer-for-large-scale-data/))
 - [Mining Benchmarks](https://filecoin-benchmarks.on.fleek.co/)
