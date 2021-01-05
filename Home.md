@@ -18,6 +18,7 @@ This page lists resources, tooling, and other community projects to aid in insta
 Resources for setting up Filecoin and connecting to a network.
 
   - [network.filecoin.io](https://network.filecoin.io) - network overview
+  - [mainnet status](https://filecoin.statuspage.io/)
 
 Node Implementations
   - [Lotus](https://github.com/filecoin-project/lotus) - _**Recommended**_ - most advanced implementation and [security audited](https://spec.filecoin.io/#section-intro.implementations-status) 
