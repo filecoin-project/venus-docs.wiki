@@ -129,14 +129,22 @@ Tools and resources to check status & details for the network & chain.
     - listed on [Product Hunt here](https://www.producthunt.com/posts/slate-f195dcdd-18e2-4dc2-8c70-45208ccbb862)
 
 ## 4. Mining
+
+#### Dashboards and Reputation Systems
 - [SpaceGap](https://spacegap.github.io/)
   - shows storage proof deadlines and sector details for the top 50 miners
+- [Codefi Miner Reputation System](https://www.storage.codefi.network/)
+
+#### Miner Tools
+- [Mining Benchmarks](https://filecoin-benchmarks.on.fleek.co/)
 - [Lotus Farcaster](https://github.com/s0nik42/lotus-farcaster) - Prometheus, Grafana and Python monitoring dashboard
+- [Hactar](https://www.hactar.app/) - analytics for your Filecoin miner node
+
+#### Miner Programs
 - [Filecoin Plus Verified Data Program](https://github.com/filecoin-project/filecoin-plus-client-onboarding)
 - [Filecoin Discover Store](https://store.filecoin-discover.com/)
     - where Storage miners can buy hard drives with offline data filled with important datasets - ([blog post](https://filecoin.io/blog/offline-data-transfer-for-large-scale-data/))
-- [Mining Benchmarks](https://filecoin-benchmarks.on.fleek.co/)
-- [Hactar](https://www.hactar.app/) - analytics for your Filecoin miner node
+- [Miner X]()
 
 ## 5. Wallets
 
