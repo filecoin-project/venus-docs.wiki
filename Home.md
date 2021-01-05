@@ -119,7 +119,6 @@ Tools and resources to check status & details for the network & chain.
 - [js-rle](https://github.com/willscott/js-rle) - RLE+ Spec. Learn about [rle-bitset-encoding in the Filecoin Spec](https://spec.filecoin.io/#section-appendix.data_structures.rle-bitset-encoding)
 
 
-
 #### REST Clients
 - [Starling Storage REST API + CLI](https://github.com/smalldata-industries/starling-api) - RESTful API + Node.js CLI that simplifies storing data for preservation use cases - visit [Starlingstorage.io](https://starlingstorage.io/)
 
@@ -127,6 +126,9 @@ Tools and resources to check status & details for the network & chain.
 - [**Slate**](https://slate.host/)
     - a file-sharing client and network to collect, organize, and link files together 
     - listed on [Product Hunt here](https://www.producthunt.com/posts/slate-f195dcdd-18e2-4dc2-8c70-45208ccbb862)
+
+#### Ecosystem Projects
+[Awesome Filecoin](https://www.awesomefilecoin.com/) - awesome projects on Filecoin
 
 ## 4. Mining
 
