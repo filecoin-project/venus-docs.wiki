@@ -136,6 +136,7 @@ Tools and resources to check status & details for the network & chain.
 - [Codefi Miner Reputation System](https://www.storage.codefi.network/) - best miners, their asking price, deals they’ve completed
 
 #### Miner Tools
+- [Filgas.io](https://fgas.io/) - real-time Filecoin mining gas queries
 - [Mining Benchmarks](https://filecoin-benchmarks.on.fleek.co/)
 - [Lotus Farcaster](https://github.com/s0nik42/lotus-farcaster) - Prometheus, Grafana and Python monitoring dashboard
 - [Hactar](https://www.hactar.app/) - analytics for your Filecoin miner node
