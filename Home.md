@@ -144,7 +144,7 @@ Tools and resources to check status & details for the network & chain.
 - [Filecoin Plus Verified Data Program](https://github.com/filecoin-project/filecoin-plus-client-onboarding)
 - [Filecoin Discover Store](https://store.filecoin-discover.com/)
     - where Storage miners can buy hard drives with offline data filled with important datasets - ([blog post](https://filecoin.io/blog/offline-data-transfer-for-large-scale-data/))
-- [Miner X]()
+- [Miner X Fellowship](https://docs.google.com/document/d/1iqZ2xV5tlOJMrPQAg7V1XJQZz6CF1LYDHkwRGtoV5-g/edit) - to support and learn from small-to-medium miner experience
 
 ## 5. Wallets
 
