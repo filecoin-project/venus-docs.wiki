@@ -140,8 +140,11 @@ Tools and resources to check status & details for the network & chain.
 - [Lotus Farcaster](https://github.com/s0nik42/lotus-farcaster) - Prometheus, Grafana and Python monitoring dashboard
 - [Hactar](https://www.hactar.app/) - analytics for your Filecoin miner node
 
-#### Miner Programs
-- [Filecoin Plus Verified Data Program](https://github.com/filecoin-project/filecoin-plus-client-onboarding)
+#### Storage Client Programs
+- [Slingshot Competition](https://slingshot.filecoin.io/) - currently in Phase 2
+- [Filecoin Plus Verified Data Program](https://github.com/filecoin-project/filecoin-plus-client-onboarding) - to incentivize useful storage on Filecoin with a social trust network for verified data. Clients can apply to Notaries to receive DataCap, which can be used to incentivize Miners at 10x to their quality adjusted power - increasing their probability of winning block rewards.
+
+
 - [Filecoin Discover Store](https://store.filecoin-discover.com/)
     - where Storage miners can buy hard drives with offline data filled with important datasets - ([blog post](https://filecoin.io/blog/offline-data-transfer-for-large-scale-data/))
 - [Miner X Fellowship](https://docs.google.com/document/d/1iqZ2xV5tlOJMrPQAg7V1XJQZz6CF1LYDHkwRGtoV5-g/edit) - to support and learn from small-to-medium miner experience
