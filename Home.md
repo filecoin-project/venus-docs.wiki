@@ -133,7 +133,7 @@ Tools and resources to check status & details for the network & chain.
 #### Dashboards and Reputation Systems
 - [SpaceGap](https://spacegap.github.io/)
   - shows storage proof deadlines and sector details for the top 50 miners
-- [Codefi Miner Reputation System](https://www.storage.codefi.network/)
+- [Codefi Miner Reputation System](https://www.storage.codefi.network/) - best miners, their asking price, deals they’ve completed
 
 #### Miner Tools
 - [Mining Benchmarks](https://filecoin-benchmarks.on.fleek.co/)
