@@ -11,7 +11,7 @@ This page lists resources, tooling, and other community projects to aid in insta
 - [Filecoin Specification](https://spec.filecoin.io/)
 - [Filecoin Docs](https://docs.filecoin.io)
 - [Engineering Filecoin's Economy](https://filecoin.io/2020-engineering-filecoins-economy-en.pdf) - See page 12 for Fil+ & sector info
-- [Filecoin Plus](https://filecoinplus.on.fleek.co/)
+- [Filecoin Plus](https://filecoinplus.on.fleek.co/) - verified data earns 10x rewards
 
 ## 1. Join a Network
 
