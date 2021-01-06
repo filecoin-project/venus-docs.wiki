@@ -81,6 +81,7 @@ Tools and resources to check status & details for the network & chain.
 
 - [SpaceGap](https://spacegap.github.io/)
   - shows storage proof deadlines and sector details for the top 50 miners
+- [Filstats.com](https://filstats.com) - general statistics about deals
 - [Filstats.io](https://filstats.io) - node telemetry monitoring - add your node!
 - [Sentinel](https://github.com/filecoin-project/sentinel) & [Sentinel-Visor](https://github.com/filecoin-project/sentinel-visor) - large network historical data monitoring infrastructure
 - [Slate-Sentinel API](https://sentinel.slate.host/)
