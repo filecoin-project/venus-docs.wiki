@@ -160,7 +160,7 @@ Tools for sending and receiving FIL tokens.
 
 #### Wallets
 
-- [Ledger HW wallet in Filecoin Docs](https://docs.filecoin.io/get-started/lotus/ledger/#setup-your-ledger-device) - the Ledger Live UI does not have Filecoin support yet but Ledger HW can be used with these Docs + either the Glif web wallet at [Glif.io](Glif.io) or a Lotus node.
+- [Ledger HW wallet in Filecoin Docs](https://docs.filecoin.io/get-started/lotus/ledger/#setup-your-ledger-device) - **recommended** - the Ledger Live UI does not have Filecoin support yet but Ledger HW can be used with these Docs + either the Glif web wallet at [Glif.io](Glif.io) or a Lotus node.
 
 - [Glif web wallet](https://github.com/openworklabs/filecoin-web-wallet) - **recommended** - security-audited web wallet that supports sending & receiving FIL, also integrated with a Ledger HW device (uses [filecoin-signing-tools lib](https://github.com/Zondax/filecoin-signing-tools) below) 
 - Filecoin has been [added to](https://github.com/trustwallet/wallet-core/pull/811) [Trust Wallet](https://trustwallet.com/) 
