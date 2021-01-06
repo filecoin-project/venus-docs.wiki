@@ -81,6 +81,7 @@ Tools and resources to check status & details for the network & chain.
 
 - [SpaceGap](https://spacegap.github.io/)
   - shows storage proof deadlines and sector details for the top 50 miners
+- [Filstats.io](https://filstats.io) - node telemetry monitoring - add your node!
 - [Sentinel](https://github.com/filecoin-project/sentinel) & [Sentinel-Visor](https://github.com/filecoin-project/sentinel-visor) - large network historical data monitoring infrastructure
 - [Slate-Sentinel API](https://sentinel.slate.host/)
 - [GraphQL Explorer for Filecoin Chain](https://node.glif.io/service/statediff/graphql.html) - see Docs tab for query info
@@ -98,7 +99,7 @@ Tools and resources to check status & details for the network & chain.
 
 #### Storage Status
 - [**Filecoin Storage Stats**](https://storage.filecoin.io/)
-- [Filstats](https://filstats.com/) - general statistics
+- [Filstats.com](https://filstats.com/) - general statistics about deals 
 - [CID Checker at filecoin.tools](https://filecoin.tools)
   - Shows information about stored CIDs
 - [Deals list at filfox.io](https://filfox.info/en/deal)
