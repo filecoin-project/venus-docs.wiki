@@ -133,7 +133,8 @@ Tools and resources to check status & details for the network & chain.
 [Awesome Filecoin](https://www.awesomefilecoin.com/) - awesome projects on Filecoin
 
 #### Grant Programs and Accelerators
-- [Filecoin Dev Grants](https://filecoin.io/grants) - on-going quarterly funding waves for open source projects + RFPs now funded by the [Filecoin Foundation](https://fil.org)
+- [Filecoin Dev Grants](https://filecoin.io/grants) - on-going quarterly waves for open source projects + RFPs
+   - now funded by the [Filecoin Foundation](https://fil.org)
 - [Huobi-Filecoin Incubation Center](https://filecoin.io/blog/huobi-launches-filecoin-incubation-center/)
 - [Filecoin Frontier Accelerator with LongHash](https://filecoin.io/blog/filecoin-frontier-accelerator/) - closed Nov 15, 2020
 - [Filecoin Launchpad Accelerator](https://consensys.net/blog/press-release/filecoin-launchpad-accelerator-powered-by-tachyon/) - Fall 2020
