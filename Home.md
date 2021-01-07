@@ -130,6 +130,7 @@ Tools and resources to check status & details for the network & chain.
     - listed on [Product Hunt here](https://www.producthunt.com/posts/slate-f195dcdd-18e2-4dc2-8c70-45208ccbb862)
 
 #### Ecosystem Projects
+[Filecoin Ecosystem Map](http://ipfs.io/ipfs/QmQhjHgWzaW7obwDzBnTErQvAJY6cbKu5WUKXBzYPjuxto)
 [Awesome Filecoin](https://www.awesomefilecoin.com/) - awesome projects on Filecoin
 
 #### Grant Programs and Accelerators
