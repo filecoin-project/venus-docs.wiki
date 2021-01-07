@@ -140,7 +140,7 @@ Tools and resources to check status & details for the network & chain.
 - [Filecoin Launchpad Accelerator](https://consensys.net/blog/press-release/filecoin-launchpad-accelerator-powered-by-tachyon/) - Fall 2020
 - [Apollo - Gitcoin x Filecoin](https://gitcoin.co/blog/apollo/#:~:text=APOLLO%20will%20run%20from%20August,using%20Filecoin%20and%20Web3%20ecosystem) - Summer 2020
 
-Also keep a look out for upcoming Hackathons! We've 
+Also keep a look out for upcoming Hackathons! Previous ones including Filecoin have included [EthOnline](https://ethonline.org/), [HackFS](https://hackfs.com/), [Spark University Hackathon](https://filecoin.io/blog/spark-university-hackathon/) and more...
 
 
 ## 4. Mining
