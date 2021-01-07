@@ -10,8 +10,8 @@ This page lists resources, tooling, and other community projects to aid in insta
 ## About the Protocol
 - [Filecoin Specification](https://spec.filecoin.io/)
 - [Filecoin Docs](https://docs.filecoin.io)
-- [Engineering Filecoin's Economy](https://filecoin.io/2020-engineering-filecoins-economy-en.pdf) - see page 12 for Fil+ & sector info
-- [Filecoin Plus / Fil+](https://filecoinplus.on.fleek.co/) - verified data earns 10x in rewards
+- [Engineering Filecoin's Economy](https://filecoin.io/2020-engineering-filecoins-economy-en.pdf) - see page 12 for the Fil+ verified data program that earns 10x in miner rewards
+- [Filecoin Youtube channel](https://www.youtube.com/channel/UCPyYmtJYQwxM-EUyRUTp5DA)
 
 ## 1. Join a Network
 
