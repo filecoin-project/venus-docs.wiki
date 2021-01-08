@@ -23,8 +23,8 @@ Resources for setting up Filecoin and connecting to a network.
 Node Implementations
   - [Lotus](https://github.com/filecoin-project/lotus) - _**Recommended**_ - most advanced implementation and [security audited](https://spec.filecoin.io/#section-intro.implementations-status) 
   - Other implementations in progress:
-     - [Fuhon](https://github.com/filecoin-project/cpp-filecoin)
-     - [Forest](https://github.com/ChainSafe/forest)
+     - [Fuhon](https://github.com/filecoin-project/cpp-filecoin) - C++
+     - [Forest](https://github.com/ChainSafe/forest) - Rust
      - [Venus](https://github.com/filecoin-project/venus) (formerly go-filecoin)
 
 #### Testnet
