@@ -175,9 +175,15 @@ Tools for sending and receiving FIL tokens.
 - [Ledger HW wallet in Filecoin Docs](https://docs.filecoin.io/get-started/lotus/ledger/#setup-your-ledger-device) - **recommended** - the Ledger Live UI does not have Filecoin support yet but Ledger HW can be used with these Docs + either the Glif web wallet at [Glif.io](Glif.io) or a Lotus node.
 
 - [Glif web wallet](https://github.com/openworklabs/filecoin-web-wallet) - **recommended** - security-audited web wallet that supports sending & receiving FIL, also integrated with a Ledger HW device (uses [filecoin-signing-tools lib](https://github.com/Zondax/filecoin-signing-tools) below) 
-- Filecoin has been [added to](https://github.com/trustwallet/wallet-core/pull/811) the mobile [Trust Wallet](https://trustwallet.com/) on iTunes and Play
+
 - [FilSnap MetaMask Plugin](https://filsnap.netlify.app/) - MetaMask has a new plugin system called [Snaps](https://github.com/MetaMask/metamask-snaps-beta/wiki) currently still in beta that developers can try out
 - A [Filecoin lightwallet example is in the Filecoin.js library](https://github.com/filecoin-shipyard/filecoin.js)
+
+##### Multi-currency Wallets with Filecoin support
+(We don't know if these have been security audited so please verify these for security at your own discretion.)
+- [Trust Wallet](https://trustwallet.com/)
+- [ImToken](https://token.im/)
+- [MathWallet](https://mathwallet.org/)
 
 #### Remote Signing Tools
 
