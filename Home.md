@@ -181,7 +181,7 @@ Tools for sending and receiving FIL tokens.
 #### Other Wallets & Multi-currency Wallets with Filecoin support
 
 (We do **not** know if the wallets below have been security audited so _**please verify these for security and use at your own discretion**_.)
-- [Trust Wallet](https://trustwallet.com/) - [open source](https://github.com/trustwallet/wallet-core) and affiliated with Binance
+- [Trust Wallet](https://trustwallet.com/) - [open source](https://github.com/trustwallet/wallet-core) on Github, official mobile wallet of Binance
 - [ImToken](https://token.im/)
 - [MathWallet](https://mathwallet.org/)
 - [FilWallet.ai](https://filwallet.ai/)
