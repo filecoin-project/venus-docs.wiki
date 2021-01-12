@@ -169,8 +169,7 @@ Also keep a look out for upcoming Hackathons. Previous ones involving Filecoin i
 ## 5. Wallets
 
 Tools for sending and receiving FIL tokens.
-
-#### Wallets
+- _Wallets that have had 3rd party security audits of their open source code by a reputable auditor are **recommended**._
 
 - [Ledger HW wallet in Filecoin Docs](https://docs.filecoin.io/get-started/lotus/ledger/#setup-your-ledger-device) - **recommended** - the Ledger Live UI does not have Filecoin support yet but Ledger HW can be used with these Docs + either the Glif web wallet at [Glif.io](Glif.io) or a Lotus node.
 
@@ -179,7 +178,8 @@ Tools for sending and receiving FIL tokens.
 - [FilSnap MetaMask Plugin](https://filsnap.netlify.app/) - MetaMask has a new plugin system called [Snaps](https://github.com/MetaMask/metamask-snaps-beta/wiki) currently still in beta that developers can try out
 - A [Filecoin lightwallet example is in the Filecoin.js library](https://github.com/filecoin-shipyard/filecoin.js)
 
-##### Other Wallets & Multi-currency Wallets with Filecoin support
+#### Other Wallets & Multi-currency Wallets with Filecoin support
+
 (We do **not** know if the wallets below have been security audited so _**please verify these for security and use at your own discretion**_.)
 - [Trust Wallet](https://trustwallet.com/)
 - [ImToken](https://token.im/)
