@@ -180,7 +180,7 @@ Tools for sending and receiving FIL tokens.
 - A [Filecoin lightwallet example is in the Filecoin.js library](https://github.com/filecoin-shipyard/filecoin.js)
 
 ##### Other Wallets & Multi-currency Wallets with Filecoin support
-(We do **not** know if these have been security audited so please verify these for security and use at your own discretion.)
+(We do **not** know if the wallets below have been security audited so _**please verify these for security and use at your own discretion**_.)
 - [Trust Wallet](https://trustwallet.com/)
 - [ImToken](https://token.im/)
 - [MathWallet](https://mathwallet.org/)
