@@ -179,11 +179,12 @@ Tools for sending and receiving FIL tokens.
 - [FilSnap MetaMask Plugin](https://filsnap.netlify.app/) - MetaMask has a new plugin system called [Snaps](https://github.com/MetaMask/metamask-snaps-beta/wiki) currently still in beta that developers can try out
 - A [Filecoin lightwallet example is in the Filecoin.js library](https://github.com/filecoin-shipyard/filecoin.js)
 
-##### Multi-currency Wallets with Filecoin support
-(We don't know if these have been security audited so please verify these for security at your own discretion.)
+##### Other Wallets & Multi-currency Wallets with Filecoin support
+(We do **not** know if these have been security audited so please verify these for security and use at your own discretion.)
 - [Trust Wallet](https://trustwallet.com/)
 - [ImToken](https://token.im/)
 - [MathWallet](https://mathwallet.org/)
+- [FilWallet.ai](https://filwallet.ai/)
 
 #### Remote Signing Tools
 
