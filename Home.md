@@ -105,6 +105,9 @@ Tools and resources to check status & details for the network & chain.
   - Shows information about stored CIDs
 - [Deals list at filfox.io](https://filfox.info/en/deal)
 
+#### Core Dev Calls (Monthly)
+- https://github.com/filecoin-project/tpm - for agenda, notes and recordings
+
 
 ## 3. APIs & Developer Tools
 
