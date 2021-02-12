@@ -2,4 +2,4 @@
 
 Filecoin Community Resources
 
-has moved to https://github.com/filecoin-project/filecoin-docs/wiki
+has moved to https://docs.filecoin.io/reference/
